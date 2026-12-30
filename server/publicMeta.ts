@@ -418,39 +418,6 @@ export const publicCertifications: PublicCertificationItem[] = [
     "highlighted": true
   },
   {
-    "id": "cert-dp-203",
-    "vendor": "Microsoft Azure & Fabric",
-    "code": "DP-203",
-    "name": {
-      "pt": "DP-203",
-      "en": "DP-203"
-    },
-    "credentialType": "exam",
-    "highlighted": true
-  },
-  {
-    "id": "cert-dp-700",
-    "vendor": "Microsoft Azure & Fabric",
-    "code": "DP-700",
-    "name": {
-      "pt": "DP-700",
-      "en": "DP-700"
-    },
-    "credentialType": "exam",
-    "highlighted": true
-  },
-  {
-    "id": "cert-dp-900",
-    "vendor": "Microsoft Azure & Fabric",
-    "code": "DP-900",
-    "name": {
-      "pt": "DP-900",
-      "en": "DP-900"
-    },
-    "credentialType": "exam",
-    "highlighted": false
-  },
-  {
     "id": "cert-aws-saa",
     "vendor": "AWS",
     "name": {
@@ -471,21 +438,64 @@ export const publicCertifications: PublicCertificationItem[] = [
     "highlighted": false
   },
   {
-    "id": "cert-sf-de",
-    "vendor": "Other",
+    "id": "cert-dp-203",
+    "vendor": "Microsoft",
+    "code": "DP-203",
     "name": {
-      "pt": "Snowflake — Data Engineering e Data Warehouse",
-      "en": "Snowflake — Data Engineering & Data Warehouse"
+      "pt": "DP-203 — Azure Data Engineer Associate",
+      "en": "DP-203 — Azure Data Engineer Associate"
+    },
+    "credentialType": "exam",
+    "highlighted": true
+  },
+  {
+    "id": "cert-dp-700",
+    "vendor": "Microsoft",
+    "code": "DP-700",
+    "name": {
+      "pt": "DP-700 — Fabric Data Engineer Associate",
+      "en": "DP-700 — Fabric Data Engineer Associate"
+    },
+    "credentialType": "exam",
+    "highlighted": true
+  },
+  {
+    "id": "cert-dp-900",
+    "vendor": "Microsoft",
+    "code": "DP-900",
+    "name": {
+      "pt": "DP-900 — Azure Data Fundamentals",
+      "en": "DP-900 — Azure Data Fundamentals"
+    },
+    "credentialType": "exam",
+    "highlighted": false
+  },
+  {
+    "id": "cert-sf-de",
+    "vendor": "Snowflake",
+    "name": {
+      "pt": "Data Engineering",
+      "en": "Data Engineering"
+    },
+    "credentialType": "training",
+    "highlighted": false
+  },
+  {
+    "id": "cert-sf-dw",
+    "vendor": "Snowflake",
+    "name": {
+      "pt": "Data Warehouse",
+      "en": "Data Warehouse"
     },
     "credentialType": "training",
     "highlighted": false
   },
   {
     "id": "cert-sap-abap",
-    "vendor": "Other",
+    "vendor": "SAP (Stefanini)",
     "name": {
-      "pt": "SAP — ABAP",
-      "en": "SAP — ABAP"
+      "pt": "Desenvolvedor ABAP",
+      "en": "ABAP Developer"
     },
     "credentialType": "training",
     "highlighted": false

@@ -138,7 +138,13 @@ export interface PublicEngineeringDecision {
   learnings: LocalizedText[];
 }
 
-export type CertVendor = 'Databricks' | 'Microsoft Azure & Fabric' | 'AWS' | 'Other';
+export type CertVendor =
+  | 'Databricks'
+  | 'Microsoft'
+  | 'AWS'
+  | 'Snowflake'
+  | 'SAP (Stefanini)'
+  | 'Other';
 export type CredentialType = 'certification' | 'exam' | 'training';
 export type CredentialValidity = 'active' | 'expired' | 'completed';
 

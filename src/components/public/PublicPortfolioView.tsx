@@ -130,14 +130,21 @@ export const PublicPortfolioView: React.FC<PublicPortfolioViewProps> = ({
     [data.projects]
   );
 
-  const professionalCerts = data.certifications.filter((c) => c.credentialType === 'certification');
-  const microsoftExams = data.certifications.filter((c) => c.credentialType === 'exam');
-  const additionalTraining = data.certifications.filter((c) => c.credentialType === 'training');
+  const databricksCerts = data.certifications.filter((c) => c.vendor === 'Databricks');
+  const cloudCerts = data.certifications.filter(
+    (c) => c.vendor === 'AWS' || c.vendor === 'Microsoft'
+  );
+  const otherQualifications = data.certifications.filter(
+    (c) =>
+      c.vendor !== 'Databricks' &&
+      c.vendor !== 'AWS' &&
+      c.vendor !== 'Microsoft'
+  );
 
   const certGroups = [
-    { key: 'certifications', title: t.credentials.groupCerts, items: professionalCerts },
-    { key: 'exams', title: t.credentials.groupExams, items: microsoftExams },
-    { key: 'training', title: t.credentials.groupTraining, items: additionalTraining },
+    { key: 'databricks', title: t.credentials.groupDatabricks, items: databricksCerts },
+    { key: 'cloud', title: t.credentials.groupCloud, items: cloudCerts },
+    { key: 'other', title: t.credentials.groupOther, items: otherQualifications },
   ].filter((g) => g.items.length > 0);
 
   const { settings } = data;
@@ -696,7 +703,7 @@ export const PublicPortfolioView: React.FC<PublicPortfolioViewProps> = ({
               </div>
             </div>
 
-            {/* Certifications grouped by category (Professional Certifications / Microsoft Exams / Additional Training) */}
+            {/* Certifications grouped by platform (Databricks / Cloud / Other Qualifications) */}
             <div className="space-y-4">
               <div className="space-y-1 max-w-3xl">
                 <h3 className="text-lg font-semibold text-[#1f2933]">
