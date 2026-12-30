@@ -1,0 +1,52 @@
+Atualize apenas o estudo de caso existente de Databricks Genie, nos idiomas PT e EN. Preserve a rota /projects/recurring-incident-analytics-genai, os outros 17 casos, a ordem dos destaques, a identidade visual e os recursos de compartilhamento. Gere uma prévia para aprovação. Não publique automaticamente.
+
+Mantenha “Produção” / “Production”. Apresente as duas entregas no mesmo estudo, a aplicação para o varejo e o framework de engenharia. Use os textos a seguir. Evite repeti-los em vários campos do modal.
+
+PT-BR
+
+Título
+Databricks Genie em produção para análise de incidentes recorrentes
+
+Resumo do cartão
+Desenvolvi o cliente Python, as ferramentas de configuração e os testes automatizados do Genie. Nossa equipe implantou o framework e a aplicação em produção no varejo.
+
+Problema e entrega
+Para priorizar incidentes recorrentes, gestores precisavam solicitar análises e aguardar consultas manuais. Em uma equipe de cinco profissionais, desenvolvi uma solução com o Databricks Genie que permite investigar recorrência, estimar custos de remediação e selecionar problemas para análise de causa raiz. Na análise inicial, examinamos mais de 36 mil incidentes e priorizamos três problemas para investigação.
+
+Minha contribuição em engenharia
+Desenvolvi individualmente o cliente Python para a API de conversação do Genie e os scripts para exportar, versionar e aplicar configurações. Modelei os dados, escrevi SQL, configurei as instruções do agente e validei as respostas. Participei da apresentação da solução aos executivos.
+
+Decisão de arquitetura
+Transferi regras de negócio das instruções do agente para views SQL. Assim, o Genie podia consultar cálculos definidos na camada de dados sem precisar reconstruí-los em cada resposta.
+
+Avaliação e operação
+Criei uma metodologia de avaliação que repete as mesmas perguntas e compara o SQL gerado e a variação dos resultados numéricos. Examinei também as respostas em relação às regras de negócio. O SQL pode mudar sem alterar o resultado, e a estabilidade sozinha não comprova que a resposta esteja correta. A equipe colocou em produção tanto o framework quanto a aplicação.
+
+EN
+
+Title
+Databricks Genie in Production for Recurring Incident Analysis
+
+Card summary
+I built the Python client, configuration tools, and automated benchmarks for Genie. Our team deployed both the framework and the application for a retail customer.
+
+Problem and delivery
+Service managers relied on ticket requests and manual queries to prioritize recurring incidents. As part of a five-person team, I developed a Databricks Genie application that helps managers investigate recurring issues, estimate remediation costs, and select problems for root cause analysis. We analyzed over 36,000 incidents in the initial assessment and prioritized three issues for investigation.
+
+My engineering contribution
+I independently developed the Python client for the Genie Conversation API and the scripts to export, version, and apply configurations. I modeled the data, wrote SQL, configured the agent’s instructions, validated answers, and helped present the solution to executives.
+
+Architecture decision
+I moved business rules from the agent’s instructions into SQL views. Genie could then query calculations defined in the data layer without reconstructing them for every answer.
+
+Evaluation and operations
+I designed an automated evaluation method that repeats questions and compares the generated SQL and numerical results across runs. I also checked answers against business rules. Different queries can produce the same result, and consistent answers can still be wrong. Our team deployed both the framework and the application to production.
+
+Diagrama conceitual PT / EN
+Mostre dois fluxos complementares em um desenho responsivo.
+Uso: Gestor → pergunta em linguagem natural → Genie → views SQL → resposta para apoiar a investigação.
+Engenharia: Scripts de exportação e aplicação ↔ configurações versionadas. Cliente Python → perguntas repetidas → comparação de SQL e resultados → revisão humana.
+EN: Service manager → natural language question → Genie → SQL views → answer to support investigation.
+Engineering: Export and deployment scripts ↔ versioned configurations. Python client → repeated questions → comparison of SQL and results → human review.
+
+Use apenas descrições funcionais. Não insira nomes de clientes, fornecedores de serviço internos, credenciais, identificadores, código corporativo, URLs privadas, nomes de objetos, fórmulas, valores financeiros ou percentuais internos. Não incluir alegações de precisão geral, garantia de consistência, CI/CD ativo ou comparações de velocidade. Não reapresentar como hackathon ou protótipo. Não expor estas orientações na página. Atualizar também a capa e metadados do caso. Verificar o link direto nas duas línguas e a troca de idioma com o estudo aberto.

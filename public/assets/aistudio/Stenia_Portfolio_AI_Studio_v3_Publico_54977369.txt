@@ -1,0 +1,41 @@
+ATUALIZAÇÃO DO PORTFÓLIO DE STÊNIA LUIZ SANTOS | PT-BR E EN
+
+Prepare uma prévia para revisão. Não publique automaticamente. Mantenha a identidade visual, os 18 estudos públicos com conteúdo autorizado, a ordem dos seis destaques, as rotas seguras, os filtros, a busca e o seletor de idiomas. Priorize a remoção do conteúdo administrativo antes das alterações de apresentação. Use somente o conteúdo público autorizado. Não peça nem importe arquivos internos, credenciais ou documentos de clientes.
+
+1. Versão exclusivamente pública
+
+Remova da aplicação de portfólio a administração, o login, os respectivos componentes e rotas, as funções de cadastro e edição, importação e exportação, campos internos, indicadores restritos, mapeamentos e dependências exclusivamente administrativas. Não basta escondê-los na tela. A publicação deve usar um conjunto separado de dados contendo somente campos e textos destinados à exibição pública. Não inclua cópias dos cadastros privados, nem dados de teste derivados de material de cliente. Não conecte a aplicação pública a um serviço administrativo.
+
+Não apague dados de origem, backups ou recursos externos. Se já houver dados restritos no ambiente hospedado, interrompa a publicação e sinalize a categoria e o local do problema sem reproduzir conteúdo. Não copie esses dados para outra aplicação, nem para a resposta.
+
+2. Estudo de modernização de BI
+
+Use o identificador neutro “legacy-bi-modernization” para o estudo e os ativos correspondentes. Use “Modernização de BI legado” e “Legacy BI Modernization” para os títulos. Generalize o setor para “Indústria” e “Manufacturing”. Retire do material distribuído nomes de clientes, subsetor industrial específico, ferramenta de origem, endereço anterior, referências a mapeamentos internos e nomes técnicos do cliente. Não mantenha o identificador antigo em uma tabela pública de redirecionamento, histórico de rotas, arquivos ou textos ocultos. Aceite substituir esse link. O acesso ao endereço retirado não deve revelar o identificador novo nem o conteúdo antigo. Preserve os links dos demais estudos.
+
+Revise textos, traduções, cartões, modais, dados de busca, arquivos estáticos, mapas de código publicados, imagens e seus nomes, mapas do site, URLs canônicas, tags de compartilhamento e páginas de erro. Gere nova capa e metadados usando apenas o novo endereço. Verifique se recursos antigos continuam acessíveis na publicação ou no cache e reporte qualquer pendência sem repetir o nome antigo.
+
+PT: Lidero a análise de um ambiente de BI legado. Recupero regras de negócio e a origem dos indicadores a partir do código e valido as interpretações com as equipes responsáveis. Estruturei um método reutilizável de análise assistida por IA com revisão humana.
+EN: I lead a legacy BI assessment. I trace business rules and metric definitions back to source code and validate my findings with business teams. I developed a reusable approach to AI-assisted analysis with human review.
+
+3. Genie e telemetria
+
+Dê prioridade à entrega em produção. Retire referências repetitivas à competição de origem nos cartões, na busca, nos textos de apoio e nos detalhes do Genie. Não acrescente percentual de recorrência nem valor de remediação. Não publique explicações sobre o motivo da omissão. Não caracterize custos estimados como economia. Use esta redação nas duas línguas, adaptando o comprimento do cartão sem repetir o conteúdo.
+
+PT: Em uma equipe de cinco pessoas, desenvolvi uma solução em Databricks Genie que entrou em produção no varejo. Modelei os dados, escrevi consultas SQL, configurei as instruções do Genie e validei as respostas. Na análise inicial, examinamos mais de 36 mil incidentes e priorizamos três problemas para investigação de causa raiz.
+EN: As part of a five-person team, I developed a Databricks Genie solution now in production for a retail customer. I modeled the data, wrote SQL queries, configured Genie instructions, and validated the answers. In our initial analysis, we examined over 36,000 incidents and prioritized three issues for root cause investigation.
+
+Na telemetria, exibir “58 APIs · 5 fornecedores · 22 pipelines” e “58 APIs · 5 providers · 22 pipelines”. Distinguir a equipe de até oito profissionais e os 2,8 bilhões de registros mensais. Não atribuir esses indicadores a outros estudos.
+
+Preserve os demais ajustes aprovados. A redução de 70% refere-se ao tempo de implantação. A evidência fica com o cliente. As 160 mil consultas por mês foram medidas durante a migração. As duas semanas referem-se à criação de um pipeline completo. Os minutos referem-se apenas à configuração de uma fonte compatível. Não calcular um percentual entre atividades diferentes. Preservar implantação e operação de ML em AWS e Azure.
+
+4. Posicionamento e contato
+
+Use “Senior Data Engineer | Technical Leadership · AI & Solution Architecture” como apresentação profissional em ambos os idiomas e nos metadados gerais. Preserve a formação e os projetos. Não apresentar FDE como cargo já exercido. Se incluir a linha do tempo, mantê-la em seção separada, sem cruzar datas, empresas ou clientes com identificadores de estudos. Usar as experiências em ordem cronológica inversa, Stefanini Group desde 2022, Workana 2018–2022, Vale 2011–2018, L’Oréal 2007–2011.
+
+Adicionar na seção Contato e no rodapé um link de e-mail visível e acessível com o texto “steniasantos@gmail.com” e href “mailto:steniasantos@gmail.com”. Manter LinkedIn, GitHub e RAG. Não exibir telefone nem criar formulário com armazenamento.
+
+Preparar o suporte a dois PDFs públicos. Usar caminhos relativos como /cv/Stenia_Luiz_Santos_CV_Public_EN.pdf e /cv/Stenia_Luiz_Santos_CV_Public_PT.pdf. Os arquivos ainda não foram fornecidos. Não criar documentos fictícios nem usar os currículos originais. Ativar cada botão apenas quando o respectivo arquivo aprovado estiver anexado e abrir como PDF válido. Não publicar caminhos locais, links vazios ou botões que retornem a página inicial. Em inglês, mostrar “Download CV (English)” e “Download CV (Portuguese)”. Em português, mostrar “Baixar currículo (português)” e “Baixar currículo (inglês)”. Priorizar o idioma ativo.
+
+5. Critérios de aceite
+
+Verificar a versão final compilada em sessão sem login, no computador e em tela estreita. Confirmar que não há administração, dados privados nem identificadores antigos nos arquivos públicos. Verificar os 18 estudos em cada língua, a nova rota de BI, as capas de compartilhamento, a troca de idioma, o botão de copiar link, a busca, os filtros, o e-mail e o comportamento na ausência dos PDFs. Separar no retorno o que foi testado, o que foi apenas alterado e o que depende de acesso ao ambiente de hospedagem. Não exibir estas instruções na interface.

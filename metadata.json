@@ -1,0 +1,6 @@
+{
+  "name": "DataArch Playbook & Decision Hub",
+  "description": "Hub vivo de arquitetura de dados, inteligência de projetos e decisões técnicas para Engenharia de Dados, MLOps e IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

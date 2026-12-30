@@ -1,0 +1,172 @@
+PEDIDO ÚNICO PARA O GOOGLE AI STUDIO • VERSÃO 2 • SUBSTITUI A ANTERIOR
+Portfólio de Stênia Luiz Santos • Revisão de conteúdo PT-BR e EN
+
+Atualize o aplicativo existente para apresentar minha experiência em engenharia de software, dados e IA com clientes, da descoberta à operação. O público inclui recrutadores e lideranças de engenharia que avaliam profissionais para Forward Deployed Engineering. Não me atribua o cargo de FDE. Aplique em prévia para revisão, sem publicar nem mudar acessos ou infraestrutura.
+
+1. Preserve a estrutura e os dados
+
+Mantenha identidade visual, nome, navegação, seletor de idioma, pesquisa, filtros, links individuais, botão de copiar, catálogo, gestão privada e importação/exportação existentes. Não introduza Firebase, login público ou novos serviços. Não sobrescreva cadastros personalizados. Atualize a fonte de conteúdo utilizada pelos cartões, páginas de detalhe, indicadores, diagramas, seção Decisões, pesquisa e resultados de busca. Preserve identificadores internos estáveis e links existentes. Nenhum identificador ou dado confidencial deve aparecer no conteúdo público, nas URLs compartilháveis ou nos metadados. Se houver conflito com um link antigo, sinalize antes de mudar a rota.
+
+Os números de 01 a 18 abaixo indicam a ordem do catálogo antes da revisão, não são novos IDs. Identifique os projetos pelos títulos. Mantenha os 18 registros. Não invente empresas, contratos, métricas, depoimentos, provas, cargos ou tecnologias. Não inclua dados novos protegidos. Alterações editoriais devem preservar as nuances técnicas em ambos os idiomas. Não publique estas instruções, notas de auditoria ou pedidos de confirmação.
+
+2. Abertura e ordem
+
+Preserve a identidade visual e use como linha profissional “Senior Data & AI Engineer | Technical Leadership”. Mantenha a disponibilidade para trabalho remoto sem afirmar disponibilidade para viagens. Traga os projetos em destaque para logo após a abertura. Preserve a filosofia de engenharia e os diferenciais mais abaixo. Evite repetir os seis destaques logo em seguida no catálogo expandido. O catálogo completo deve continuar acessível com os 18 itens e filtros.
+
+PT
+Trabalho diretamente com clientes para entender problemas operacionais, projetar a arquitetura e desenvolver aplicações e plataformas de dados com IA. Acompanho as entregas em produção e ajusto a solução com quem a utiliza.
+
+Tenho mais de 13 anos em tecnologia e formação em Gestão Financeira. Em consultoria, combino desenvolvimento de software, liderança técnica e pré-vendas, da primeira conversa com o cliente à operação.
+
+EN
+I work directly with customers to understand operational problems, design the architecture, and build applications and data platforms that use AI. I support deployments and refine the solution with the people who use it.
+
+I bring over 13 years in technology and a background in finance. My consulting work combines software development, technical leadership, and pre-sales, from the first customer conversation through production support.
+
+Destaques, nesta ordem: 01 CCO, 18 Telemetria, 02 Lakehouse, 03 Genie, 08 Modernização de BI e 05 RAG. Mantenha 04 na seção de liderança e 06 na de pesquisa, com links para os respectivos estudos. Não duplique os registros. Não atribua ao CCO as métricas da plataforma de telemetria. Descreva os dois como entregas relacionadas.
+
+3. Diretrizes de redação
+
+Nos cartões, priorize o que entreguei, o uso em produção e os resultados mensurados. Use o detalhamento para mostrar o problema do cliente, minha contribuição, as decisões de engenharia, as evidências e os limites. Ao traduzir, preserve sujeito, estágio, unidade, período e escopo. As confirmações da autora nesta versão substituem as instruções anteriores. “Medido” significa que houve medição no projeto. Não implica auditoria externa nem disponibilidade pública da documentação. Não peça ao cliente logs, imagens, comprovantes ou qualquer informação interna.
+
+Use os resumos PT e EN abaixo nos cartões, sem reticências nem palavras cortadas. Em cada detalhe, comece pela atividade do cliente, minha contribuição individual e o estágio real. Preserve decisões técnicas, alternativas, arquitetura e limitações que acrescentem informação. Retire repetições entre papel e contribuição. Diferencie o que entreguei do que a equipe fez e do que foi apenas proposto. Conserve os fluxos e traduza os rótulos explicativos, preservando nomes de tecnologias. Evite “alta acurácia”, “conformidade integral”, “ganho expressivo”, “zero falhas” e equivalentes sem evidência. Não apresente uma meta como entrega.
+
+4. Revisão dos 18 estudos
+
+01 — Centro de Controle Operacional e Manutenção Preditiva / Operations Control Center & Predictive Maintenance
+PT: Criei a metodologia do centro de controle e liderei a implantação da primeira torre, dedicada à manutenção preditiva de equipamentos pesados em Databricks.
+EN: I designed the control center methodology and led the production rollout of its first workstream, predictive maintenance for heavy equipment on Databricks.
+Estágio no filtro e cartão: Produção / Production. Detalhe: Primeira torre em produção / First workstream in production. Ajustar também o aviso inicial, papel, implementação, resultados, medição e limitações. Não substituir indiscriminadamente toda menção ao MVP. Ele foi um marco anterior. Separar as cinco frentes previstas das cinco etapas analíticas da metodologia. Não dizer que as cinco frentes entraram em operação. Substituir “Destaque acadêmico” por “Tema do TCC do MBA • USP/ESALQ” / “MBA capstone project • USP/ESALQ”.
+PT: Em cerca de quatro semanas, entreguei o primeiro MVP funcional em Databricks. Depois, colocamos a torre de manutenção em produção. Quando identificamos distorções nos apontamentos manuais de horímetro, priorizamos a telemetria dos sensores. Adaptamos também a interface às telas físicas da sala de controle para facilitar a leitura pela equipe de operação. Apoiei a elaboração da proposta técnica e comercial de expansão.
+EN: I delivered the first working MVP on Databricks in about four weeks. We subsequently deployed the maintenance workstream to production. When manual engine-hour readings proved unreliable, we prioritized direct sensor telemetry. We also adapted the interface to the control room displays so operators could read it more easily. I contributed to the technical and commercial proposal for expansion.
+Sem prazo para a implantação, percentual de economia ou uso de programação assistida por IA nesse projeto.
+
+02 — Lakehouse em Databricks e framework de ingestão / Databricks Lakehouse & Reusable Ingestion Framework
+PT: Construí um framework em PySpark que padronizou a integração de mais de 20 fontes SQL e APIs REST em um lakehouse no Databricks para um cliente dos EUA.
+EN: I built a reusable PySpark framework that standardized ingestion from over 20 SQL and REST API sources into a Databricks lakehouse for a US customer.
+PT — Entrega: Fui a principal desenvolvedora da plataforma, criada do zero em contato direto com o cliente em inglês. Antes, desenvolver um pipeline completo levava cerca de duas semanas. Com o framework pronto, configurar uma nova fonte compatível passou a levar minutos. O código compartilhado trata validações de esquema, deduplicação, auditoria e gravação em Delta Lake.
+EN — Delivery: As the platform’s primary developer, I worked directly with the customer in English to build the lakehouse from the ground up. Building an entire pipeline previously took about two weeks. Once the framework was in place, configuring a compatible source took minutes. Shared code handles schema validation, deduplication, audit logging, and Delta Lake writes.
+Indicadores separados: “Mais de 20 fontes integradas” / “20+ sources integrated” e “Minutos para configurar uma fonte compatível” / “Minutes to configure a supported source”. As duas semanas são contexto histórico do ciclo completo. Retirar setas, razões e percentuais entre esses tempos. Não sugerir testes, homologação e implantação em minutos. Destacar CI/CD, qualidade, governança e instruções reutilizáveis para desenvolvimento assistido por IA. Tratar exploração com Genie como protótipo neste caso.
+
+03 — Análise de incidentes recorrentes com Databricks Genie / Recurring Incident Analysis with Databricks Genie
+PT: Desenvolvi com outros quatro profissionais uma solução de análise de incidentes no Databricks Genie. Criada em um hackathon, a aplicação entrou em produção no varejo.
+EN: I worked with four teammates to build an incident analysis application using Databricks Genie. It started as a hackathon project and is now running in production for a retail customer.
+Estágio atual em todas as superfícies: Produção / Production. Origem secundária: Databricks Geniethon / Built at the Databricks Geniethon. Permitir encontrá-lo por hackathon sem duplicar o projeto. Atualizar também o aviso inicial, a implementação, os resultados e as limitações. Remover toda menção a “apenas protótipo”. Não alegar responsabilidade individual pela implantação ou operação contínua.
+PT — Entrega: Modelei os dados, escrevi consultas SQL, configurei as instruções do Genie e validei as respostas, descartando consultas incorretas. Também participei da apresentação executiva. Na análise inicial, a equipe examinou mais de 36 mil incidentes e priorizou três problemas para investigação de causa raiz. Antes, obter essas análises por chamado podia levar dias. Na demonstração, o Genie respondeu às perguntas em segundos. Após o evento, a equipe colocou a solução em produção.
+EN — Delivery: I modeled the data, wrote SQL queries, configured Genie instructions, and validated the answers, rejecting incorrect queries. I also helped deliver the executive pitch. In the initial analysis, our team examined over 36,000 incidents and prioritized three issues for root cause investigation. Requests through the support queue could take days. During the demo, Genie answered questions in seconds. The team subsequently deployed the solution to production.
+Manter o volume e as três prioridades vinculados ao levantamento inicial, sem extrapolar para o volume mensal, disponibilidade ou SLA em produção. Distinguir custo estimado de remediação de economia realizada. Preservar a confidencialidade dos valores omitidos. Não afirmar que três causas foram comprovadas.
+
+04 — Estruturação da área de Ciência de Dados / Building a Data Science Practice
+PT: Identifiquei a oportunidade, apoiei a proposta aprovada e conduzi com a diretoria a priorização de mais de 20 iniciativas de ciência de dados.
+EN: I identified the opportunity, helped secure project approval, and worked with executives to prioritize more than 20 data science initiatives.
+Preservar definição de perfis, mentoria, método de projetos de ML e colaboração comercial. Ligar ao caso 12 como aplicação específica. Não computar o mesmo impacto financeiro duas vezes.
+
+05 — Assistente de documentos com RAG / Document Q&A Assistant with RAG
+PT: Desenvolvi uma prova de conceito com FastAPI, ChromaDB e Streamlit que responde a perguntas e exibe os trechos usados como fonte.
+EN: I built a proof of concept with FastAPI, ChromaDB, and Streamlit that answers questions and shows the supporting passages.
+Manter Prova de conceito / Proof of Concept. Destacar o fluxo da pergunta da interface à API, recuperação, geração e fontes. Incluir no próprio estudo link para https://github.com/sluiz-stf/rag-genai-poc. Usar “Código público” / “Public code” sem presumir licença. Não anunciar Cross-Encoder ativo no endpoint, implantação corporativa ou métricas de qualidade. Não alterar o repositório.
+
+06 — Apoio à decisão sobre o uso de IA por atividade / Decision Support for AI Use at the Task Level
+PT: Investigo quando vale a pena usar IA, automação convencional ou trabalho humano e se o esforço de decidir compensa os benefícios obtidos.
+EN: I study when to use AI, conventional automation, or human work, and whether the benefits of a structured decision outweigh its cost.
+Alinhar cartão e seção Pesquisa. Pesquisa independente em desenvolvimento. Piloto de busca bibliográfica realizado. Avaliação da matriz em campo ainda planejada. Não afirmar matrícula, orientador, originalidade comprovada, artigo publicado ou validação em andamento. Remover a generalização sobre o comportamento das organizações. Não publicar o protocolo, dados ou resultados internos da pesquisa.
+
+07 — Avaliação de tecnologia para dados contábeis / Evaluating a Tool for Accounting Data
+PT: Conduzi uma prova de conceito de desempenho e conciliação de saldos que fundamentou a recomendação de não adotar a ferramenta.
+EN: I tested performance and balance reconciliation in a proof of concept that informed a recommendation against adopting the tool.
+Também na seção Decisões, tratar conciliação exata como requisito, e a recomendação como resultado. Não inferir prejuízo evitado, economia ou garantia de integridade. Corrigir “prévia a contratação” para “prévia à contratação”.
+
+08 — Modernização de BI legado / Legacy BI Modernization
+PT: Lidero o levantamento do ambiente legado, recupero regras e linhagem a partir do código e valido a interpretação com as áreas de negócio.
+EN: I lead the legacy BI assessment, trace business rules and data lineage through code, and validate findings with business teams.
+Manter Em andamento / In progress. Mostrar como organizei auditoria cruzada entre ferramentas de IA e revisão humana. Marcar o diagrama Medalhão, Kimball e Unity Catalog como arquitetura proposta, sem retratar a migração como concluída. Evitar dizer que o produto do fornecedor foi descontinuado. Preferir “indústria” / “manufacturing” no setor.
+
+09 — Confiabilidade automotiva / Automotive Reliability
+PT: Desenvolvi uma aplicação em R para analisar mais de 50 milhões de registros de garantia com modelos Weibull e riscos competitivos.
+EN: I built an R application to analyze over 50 million warranty records using Weibull models and competing risks.
+Mostrar tratamento de censura à direita, discussão com engenharia e posterior visualização em Power BI. Retirar a alegação de redução de custo de recall sem base comparável. Descrever como a análise apoiou a priorização. Evitar generalizações sobre superioridade de modelos.
+
+10 — Inventário industrial e integração SAP / Industrial Asset Inventory & SAP Integration
+PT: Liderei cerca de dez profissionais em um inventário nacional e integrei dispositivos de coleta ao SAP FI-AA para conciliar ativos físicos e registros contábeis.
+EN: I led a team of about ten on a nationwide inventory and integrated field devices with SAP FI-AA to reconcile physical assets with accounting records.
+Priorizar integração e liderança. Mencionar controles SOX sem alegar certificação, aprovação irrestrita em auditoria ou conformidade total. Omitir dimensão patrimonial sem confirmação.
+
+11 — MLOps em produção em Azure e AWS / Production MLOps on Azure and AWS
+PT: Implantei e operei modelos de machine learning em AWS e Azure, com esteiras de entrega, versionamento e monitoramento em produção.
+EN: I deployed and operated machine learning models in production on AWS and Azure, with automated delivery pipelines, versioning, and monitoring.
+PT — Entrega: Na AWS, desenhei a arquitetura de ML, implantei modelos e acompanhei sua operação em produção. A arquitetura incluía SageMaker, Feature Store, CodePipeline e CloudWatch. Em Azure e Databricks, trabalhei com publicação de modelos no Databricks Model Serving, CI/CD no Azure DevOps e monitoramento com Azure ML.
+EN — Delivery: On AWS, I designed the ML architecture, deployed models, and supported production operations. The architecture included SageMaker, Feature Store, CodePipeline, and CloudWatch. On Azure and Databricks, I deployed models using Databricks Model Serving, implemented CI/CD with Azure DevOps, and used Azure ML for monitoring.
+Mostrar os ambientes em fluxos separados. Manter rastreabilidade com MLflow onde já documentada. Não atribuir todos os serviços aos dois ambientes. Evidenciar implantação e operação efetivas. O projeto pode estar concluído sem afirmar que a autora continua de plantão. Não prometer detecção automática de concept drift sem evidência específica.
+
+12 — Previsão de evasão estudantil / Student Attrition Prediction
+PT: Desenvolvi um modelo de evasão com dados de mais de 350 mil alunos para estimar receita em risco e apoiar a priorização de ações de retenção.
+EN: I developed a student attrition model using data from over 350,000 students to estimate revenue at risk and help prioritize retention efforts.
+Preservar LightGBM, explicabilidade SHAP e validação temporal. Usar “temporal validation” em inglês, sem assumir validação cruzada. Omitir a projeção de 500 mil no cartão. Não atribuir causalidade aos fatores de SHAP nem alegar receita recuperada ou alta acurácia sem métrica. Respeitar a decisão de não divulgar valores financeiros.
+
+13 — Migração para Databricks Lakehouse / Data Warehouse Migration to Databricks
+PT: Liderei a migração de 809 tabelas para Databricks em um ambiente com cerca de 20 TB por mês e 160 mil consultas mensais.
+EN: I led the migration of 809 tables to Databricks in an environment handling about 20 TB of data and 160,000 queries per month.
+PT — Entrega: Organizei a migração em ondas por criticidade e desenhei verificações de contagem de linhas, checksums e totais. A equipe validou os resultados com as áreas de negócio antes da transição.
+EN — Delivery: I planned migration waves by business criticality and designed reconciliation checks for row counts, checksums, and totals. We validated results with business teams before cutover.
+Separar três indicadores: 809 tabelas migradas, cerca de 20 TB/mês no ambiente e 160 mil consultas/mês. Apenas o último recebe aqui a atualização de evidência para “Medido durante o projeto” / “Measured during the project”. Não é a soma de consultas do projeto nem uma taxa atual garantida. Não apresentar 20 TB como volume total migrado. Na lição técnica, OPTIMIZE reorganiza e pode compactar arquivos. VACUUM remove arquivos não referenciados elegíveis conforme a retenção. Não denominar VACUUM compactação nem prescrever ambos para toda migração.
+
+14 — NLP para política monetária e sentimento de mercado / NLP for Monetary Policy and Market Sentiment
+PT: Desenvolvi um fluxo de processamento de texto para comparar atas do Copom e analisar sinais de sentimento em notícias e redes sociais.
+EN: I built a text processing pipeline to compare Brazilian monetary policy committee minutes and analyze market sentiment in news and social media.
+Explicitar os dois tipos de fonte separados, o processamento dos textos e como o usuário consumia os resultados. Não alegar melhora de retorno financeiro. Não colocar execução de ordens ou negociação de ativos como se fossem parte desta aplicação.
+
+15 — Otimização de custos de nuvem e CI/CD / Cloud Cost Optimization & CI/CD
+PT: Reduzi em 70% o tempo de implantação com automação de CI/CD. Também ajustei recursos de nuvem à demanda e automatizei o desligamento de capacidade ociosa.
+EN: I reduced deployment time by 70% through CI/CD automation. I also right-sized cloud resources and automated the shutdown of idle capacity.
+PT — Entrega: Padronizei as esteiras de CI/CD em Azure, incluindo verificações após a implantação. Na frente de custos de nuvem, trabalhei com redimensionamento, escala automática e acompanhamento de consumo, inclusive em GCP.
+EN — Delivery: I standardized CI/CD pipelines on Azure and added post-deployment checks. My cloud cost optimization work included rightsizing, autoscaling, and usage monitoring, including on GCP.
+PT — Indicador: Redução de 70% no tempo de implantação. Medido durante o projeto. O cliente mantém as evidências da comparação antes e depois da automação sob confidencialidade.
+EN — Metric: 70% reduction in deployment time. Measured during the project. The customer retains confidential records of the before-and-after comparison.
+Alterar “Declarado” para “Medido” e “Reported” para “Measured” nesse indicador. Retirar “estimativa” e “estimate” para esse resultado. Os 70% se referem exclusivamente ao tempo de implantação. Não transformar em economia de custos, frequência de deploy ou disponibilidade. Não publicar nem solicitar evidências internas. Não alegar validação independente, período exato ou números de origem. Não inferir que a mesma redução ocorreu nos dois provedores.
+
+16 — Integração SAP e camada semântica / SAP Integration & Semantic Modeling
+PT: Participei da migração para SAP S/4HANA e da implantação do SAP Datasphere, preservando regras de negócio e hierarquias financeiras para uso analítico.
+EN: I contributed to the SAP S/4HANA migration and SAP Datasphere rollout, preserving business rules and financial hierarchies for analytics.
+PT — Entrega: Estruturei a camada semântica no SAP Datasphere com espaços por domínio e alinhei definições com as áreas de finanças e operações. O desenho priorizou a preservação das regras do ERP na integração com as ferramentas de análise.
+EN — Delivery: I structured the semantic layer in SAP Datasphere using domain-specific spaces and aligned definitions with finance and operations teams. The design preserved ERP business rules for downstream analytics.
+Delta Sharing e Unity Catalog NÃO foram implementados neste projeto. Removê-los de tecnologias, filtros, diagramas, decisões, entregas e resultados deste caso e dos textos associados na seção Decisões. Retirar alegações de compartilhamento zero-copy ou implantação completa de SAP BDC. Não sugerir uma entrega futura contratada. Manter o fluxo realizado com S/4HANA, CDS Views, SAP Datasphere, Spaces e consumo analítico. Não modificar por esse motivo outros projetos que usem Unity Catalog.
+
+17 — Integração de despesas de viagem e controles SAP / SAP Travel Expense Integration & Controls
+PT: Desenvolvi em ABAP a integração do SAP Travel Management com o SAP FI e conduzi o trabalho da especificação à implantação durante a migração do R/3 para o ECC.
+EN: I built the ABAP integration between SAP Travel Management and SAP FI and led the work from specification through deployment during the R/3-to-ECC migration.
+PT — Resultado: Automatizamos verificações de política e conciliação de despesas. A prestação de contas de viagens, que antes levava semanas, passou a levar poucos dias.
+EN — Outcome: We automated policy checks and expense reconciliation. The travel expense reporting cycle went from several weeks to a few days.
+Uniformizar o significado em cartão, detalhe e seção Decisões. O legado diverge nas unidades dos 45 dias originais. A preferência é exibir dias úteis. Enquanto não for confirmado que 45 e 5 foram ambos contados em dias úteis, usar a redação qualitativa acima, sem percentual e sem converter números por suposição. Se a autora confirmar que os dois valores originais já eram dias úteis, usar “De 45 para 5 dias úteis” / “From 45 to 5 business days”. Preservar o papel na implementação dos controles SOX e na integração SAP.
+
+18 — Plataforma de telemetria em produção / Production Telemetry Platform
+PT: Liderei uma equipe de até oito profissionais na entrega de uma plataforma que integra 58 APIs de cinco fornecedores e processa 2,8 bilhões de registros por mês.
+EN: I led a team of up to eight in delivering a platform that integrates 58 APIs from five providers and processes 2.8 billion records per month.
+Mostrar no detalhe a decisão técnica: eventos atrasados e esquemas distintos exigiram harmonização, deduplicação e gravações idempotentes. Explicar como os dados atendem à operação e à prevenção de fraudes. Preservar 22 pipelines como contagem declarada, não como sinônimo de APIs. Trocar “2.8B” no PT por “2,8 bilhões”. Substituir “alta disponibilidade” sem taxa ou período por descrição do monitoramento. Ligar ao CCO.
+
+5. Duas evidências adicionais, sem criar novos registros
+
+Incluir dois exemplos curtos em Decisões de Engenharia ou em bloco visível de desenvolvimento e operação. Não inventar diagramas, métricas de adoção, tecnologias ou datas. Usar identificação genérica da aplicação interna.
+
+Aplicação de acompanhamento de projetos / Internal Project Tracking Application
+PT: Desenvolvi o backend e a interface de uma aplicação interna para acompanhar projetos de uma iniciativa de IA. Usei NestJS, CSS e Docker.
+EN: I built the backend and user interface of an internal application for tracking AI projects using NestJS, CSS, and Docker.
+
+Diagnóstico de desempenho no Spark / Spark Performance Troubleshooting
+PT: Um processamento no Azure Databricks já passava de 20 horas e ainda estava no lote 13 de 20. Usei o Spark UI para diagnosticar recomputações e materializei resultados intermediários em Delta Lake. Depois da mudança, a execução completa levou cerca de duas horas.
+EN: An Azure Databricks workload was still on batch 13 of 20 after more than 20 hours. I used the Spark UI to diagnose repeated computation and materialized intermediate results in Delta Lake. After the change, the full workload finished in about two hours.
+O primeiro valor é tempo parcial. Não apresentar como redução de 20 para 2 horas em execuções completas, nem como percentual ou multiplicador de desempenho.
+
+6. Consistência geral
+
+• Em competências de desenvolvimento, incluir TypeScript, Node.js, NestJS, React e Express conforme o currículo, sem atribuir automaticamente todas as tecnologias ao mesmo projeto. Preservar FastAPI, Streamlit, APIs REST e Docker Compose. Manter Java e Scala fora da lista sem confirmação. Em engenharia assistida por IA, citar a revisão humana de código e SQL e o uso de instruções reutilizáveis em projetos autorizados.
+• Na seleção pública de exames Microsoft, mostrar DP-900, DP-203 e DP-700. Não apagar histórico privado nem promover exame a credencial ativa. Não inventar datas, badges ou validade. Manter formação em Gestão Financeira e MBA em Data Science and Analytics pela USP/ESALQ.
+• Em Liderança, atribuir à equipe de telemetria o número de até oito pessoas e ao programa de inventário a equipe de aproximadamente dez. Evitar um teto geral de oito. Descrever minha atuação em escopo, arquitetura, estimativas, equipe e riscos de propostas e minha contribuição para expansão contratual.
+• Não expor nomes de clientes, repositórios privados, nomes de sistemas internos, endereços de ambientes, regras confidenciais ou valores financeiros omitidos. Usar apenas os indicadores já públicos e autorizados. Se houver incerteza sobre divulgação, manter uma versão qualitativa.
+• Preservar os rótulos de evidência. Não promover dados declarados a medidos. Se um campo não tiver valor publicável, esconder esse indicador e explicar a limitação em linguagem natural quando necessário. Evitar campos como “custo estimado relevante (estimado)”.
+• Usar termos naturais no inglês. Exemplos: “implementation” para implementação, “production support” para sustentação e “business teams” para áreas de negócio. Traduzir textos de apoio e alternativas, além dos títulos. Não truncar resumos com reticências.
+
+7. Validação antes de devolver a prévia
+
+Testar catálogo e destaques em PT e EN no desktop e em tela estreita, inclusive mudança de idioma no mesmo projeto. Verificar 18 registros únicos, seis destaques, todos os modais, busca, filtros, navegação, fechamento por teclado, links de contato e compartilhamento. Um acesso direto ao link de um estudo deve carregar o projeto certo sem revelar identificador de cliente. Garantir que a visão pública não tenha ações privadas. Preservar preferências e registros existentes. Não publicar nem enviar mensagens.
+
+Entregar uma única prévia para revisão com resumo dos ajustes, pendências e testes efetivamente realizados. Se algo não puder ser validado, marcar como não verificado. Não apresentar um teste planejado como executado.
