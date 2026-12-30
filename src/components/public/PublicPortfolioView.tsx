@@ -29,6 +29,7 @@ import {
   STAGE_LABELS,
   VALIDITY_LABELS,
 } from '../../i18n/translations';
+import { EngineeringLab } from './EngineeringLab';
 import { PublicHeader } from './PublicHeader';
 import { PublicProjectCard } from './PublicProjectCard';
 import { PublicProjectModal } from './PublicProjectModal';
@@ -346,6 +347,8 @@ export const PublicPortfolioView: React.FC<PublicPortfolioViewProps> = ({
             </div>
           )}
         </section>
+
+        <EngineeringLab lang={lang} rag={data.projects.find(p => p.slug === 'enterprise-knowledge-assistant-rag')} onSelect={onSelectProject} />
 
         {/* ENGINEERING PHILOSOPHY */}
         <section className="max-w-6xl mx-auto px-5 sm:px-8 pb-16 pt-4">
@@ -845,7 +848,7 @@ export const PublicPortfolioView: React.FC<PublicPortfolioViewProps> = ({
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#d6cfc3] bg-white text-sm font-medium text-[#1f2933] hover:border-[#3d684a] transition-colors"
                 >
                   <ExternalLink className="h-4 w-4 text-[#3d684a]" />
-                  <span>RAG PoC</span>
+                  <span>Knowledge Desk</span>
                 </a>
               )}
               {(lang === 'en' ? ['en', 'pt'] as const : ['pt', 'en'] as const).map((cvLang) => {

@@ -358,7 +358,7 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, '0.0.0.0', () => {
+  app.listen(PORT, process.env.PORTFOLIO_HOST || '0.0.0.0', () => {
     console.log(
       `Public portfolio listening on http://localhost:${PORT} (${IS_PROD ? 'prod' : 'dev'})`
     );

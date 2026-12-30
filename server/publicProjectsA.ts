@@ -800,8 +800,8 @@ export const publicFeaturedProjects: PublicProject[] = [
   {
     "slug": "enterprise-knowledge-assistant-rag",
     "title": {
-      "pt": "Assistente de documentos com RAG",
-      "en": "Document Q&A Assistant with RAG"
+      "pt": "Knowledge Desk · Assistente de documentos com RAG",
+      "en": "Knowledge Desk · Document Q&A with RAG"
     },
     "sector": {
       "pt": "Prova de conceito técnica",
@@ -811,8 +811,8 @@ export const publicFeaturedProjects: PublicProject[] = [
     "domain": "genai_agents",
     "featured": true,
     "summary": {
-      "pt": "Desenvolvi uma prova de conceito com FastAPI, ChromaDB e Streamlit que responde a perguntas e exibe os trechos usados como fonte.",
-      "en": "I built a proof of concept with FastAPI, ChromaDB, and Streamlit that answers questions and shows the supporting passages."
+      "pt": "Desenvolvi um assistente que mostra as fontes de cada resposta. A demonstração local retorna trechos de documentos. O modo opcional com OpenAI gera respostas com citações.",
+      "en": "I built a document assistant that shows the evidence behind each answer. The local demo retrieves excerpts. The optional OpenAI mode generates answers with citations."
     },
     "context": {
       "pt": "Prova de conceito com código público para explorar ingestão documental, busca vetorial e respostas com exibição dos trechos de origem.",
@@ -835,8 +835,8 @@ export const publicFeaturedProjects: PublicProject[] = [
       "en": "Keep the architecture modular, display supporting passages clearly, and ensure reproducible container execution."
     },
     "architecture": {
-      "pt": "Fluxo da pergunta: interface Streamlit → API FastAPI → recuperação de trechos no ChromaDB → geração da resposta (OpenAI) → resposta exibida com os trechos usados como fonte. Orquestração local com Docker Compose.",
-      "en": "Question flow: Streamlit interface → FastAPI API → passage retrieval in ChromaDB → response generation (OpenAI) → answer displayed alongside supporting passages. Local orchestration via Docker Compose."
+      "pt": "A interface Streamlit envia a pergunta ao FastAPI. O ChromaDB recupera os trechos por similaridade de cosseno. O modo local usa palavras e o modo generativo usa embeddings da OpenAI. Um Cross-Encoder opcional reordena os resultados.",
+      "en": "Streamlit sends the question to FastAPI. ChromaDB retrieves passages by cosine similarity using hashed words locally or OpenAI embeddings in generative mode. An optional Cross-Encoder reranks the results."
     },
     "evaluatedOptions": [
       {
@@ -876,13 +876,13 @@ export const publicFeaturedProjects: PublicProject[] = [
         "en": "Clear separation across document ingestion, vector retrieval, generation, and source display."
       },
       {
-        "pt": "Exposição da API em FastAPI com interface simples em Streamlit e Docker Compose.",
-        "en": "FastAPI backend paired with a straightforward Streamlit interface and Docker Compose."
+        "pt": "Uma falha na API conta como erro no teste, mesmo quando a resposta esperada é uma recusa.",
+        "en": "An API failure counts as an error even when the expected response is a refusal."
       }
     ],
     "implementation": {
-      "pt": "Prova de conceito com código público disponível para consulta, executável localmente com Docker Compose.",
-      "en": "Proof of concept with public source code available for inspection, runnable locally with Docker Compose."
+      "pt": "Implementei a leitura de PDF, HTML, Markdown e TXT. A demonstração roda localmente em Python com documentos sintéticos e sem chave de API.",
+      "en": "I implemented PDF, HTML, Markdown and TXT ingestion. The Python demo runs locally on synthetic documents without an API key."
     },
     "technologies": [
       "Python",
@@ -899,12 +899,12 @@ export const publicFeaturedProjects: PublicProject[] = [
       "en": "Working proof of concept demonstrating the complete flow from question to supporting source passages."
     },
     "measurementMethod": {
-      "pt": "Verificação funcional do fluxo de ingestão, recuperação e exibição de trechos.",
-      "en": "Functional check of ingestion, retrieval, and source passage display."
+      "pt": "Verifiquei três perguntas com fonte esperada e uma pergunta sem evidência. Também testei a interface no Edge.",
+      "en": "I checked three questions with expected sources and one unsupported question. I also tested the interface in Edge."
     },
     "limitations": {
-      "pt": "Escopo de prova de conceito para demonstração do fluxo RAG com exibição de fontes, sem implantação corporativa.",
-      "en": "Proof-of-concept scope demonstrating the RAG flow with source passages, not an enterprise deployment."
+      "pt": "A demonstração local não usa LLM. Testei OpenAI e Cross-Encoder com simulações. A execução em Docker e a qualidade dos modelos reais ainda precisam de validação.",
+      "en": "The local demo uses no LLM. OpenAI and Cross-Encoder tests used simulated outputs. Docker execution and live model quality still need validation."
     },
     "lessonsLearned": [
       {
@@ -929,12 +929,12 @@ export const publicFeaturedProjects: PublicProject[] = [
     ],
     "featuredOrder": 6,
     "myContribution": {
-      "pt": "Construí a aplicação ponta a ponta: leitura de documentos (PDF, Markdown e TXT), indexação em ChromaDB, API REST em FastAPI, geração com OpenAI, interface em Streamlit e execução local com Docker Compose.",
-      "en": "Built the application end to end: document ingestion (PDF, Markdown, and TXT), ChromaDB indexing, FastAPI REST API, OpenAI generation, Streamlit interface, and local execution with Docker Compose."
+      "pt": "Construí o índice, a API, a interface e os testes. Separei as recusas por falta de evidência dos erros técnicos na avaliação.",
+      "en": "I built the index, API, interface and tests. The evaluator distinguishes insufficient evidence from technical failures."
     },
     "diagramConceptLocalized": {
-      "pt": "[Pergunta na Interface Streamlit]\n  └──> [API FastAPI]\n        └──> [Recuperação Semântica no ChromaDB]\n              └──> [Geração da Resposta (OpenAI)]\n                    └──> [Resposta + Trechos Usados como Fonte]\n\n[Documentos: PDF · Markdown · TXT] ──> [Segmentação e Embeddings] ──> [ChromaDB]\n(Execução local com Docker Compose)",
-      "en": "[Question in Streamlit UI]\n  └──> [FastAPI API]\n        └──> [Semantic Retrieval in ChromaDB]\n              └──> [Response Generation (OpenAI)]\n                    └──> [Answer + Supporting Passages]\n\n[Documents: PDF · Markdown · TXT] ──> [Chunking & Embeddings] ──> [ChromaDB]\n(Local setup via Docker Compose)"
+      "pt": "Documentos → trechos → ChromaDB\nStreamlit → FastAPI → busca → reordenação opcional\nLocal → trecho original e fonte\nOpenAI → resposta com citações",
+      "en": "Documents → passages → ChromaDB\nStreamlit → FastAPI → retrieval → optional reranking\nLocal → original passage and source\nOpenAI → answer with citations"
     },
     "repositoryUrl": "https://github.com/sluiz-stf/rag-genai-poc",
     "repositoryLabel": {
