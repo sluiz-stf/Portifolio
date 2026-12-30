@@ -514,8 +514,8 @@ export const publicFeaturedProjects: PublicProject[] = [
           "en": "Problem and delivery"
         },
         "body": {
-          "pt": "Para priorizar incidentes recorrentes, gestores precisavam solicitar análises e aguardar consultas manuais. Em uma equipe de cinco profissionais, desenvolvi uma solução com o Databricks Genie que permite investigar recorrência, estimar custos de remediação e selecionar problemas para análise de causa raiz. Na análise inicial, examinamos mais de 36 mil incidentes e priorizamos três problemas para investigação.",
-          "en": "Service managers relied on ticket requests and manual queries to prioritize recurring incidents. As part of a five-person team, I developed a Databricks Genie application that helps managers investigate recurring issues, estimate remediation costs, and select problems for root cause analysis. We analyzed over 36,000 incidents in the initial assessment and prioritized three issues for investigation."
+          "pt": "Para priorizar incidentes recorrentes, gestores precisavam solicitar análises e aguardar consultas manuais. Em uma equipe de cinco profissionais, desenvolvi uma solução com o Databricks Genie que permite investigar recorrência, estimar custos de remediação e selecionar problemas para análise de causa raiz. Dos 36.194 incidentes analisados, 97,8% eram recorrentes. Estimamos o custo de remediação desses casos em cerca de US$ 885 mil, com base em uma taxa padrão por incidente. Priorizamos três problemas para investigação.",
+          "en": "Service managers relied on ticket requests and manual queries to prioritize recurring incidents. As part of a five-person team, I developed a Databricks Genie application that helps managers investigate recurring issues, estimate remediation costs, and select problems for root cause analysis. Of the 36,194 incidents we analyzed, 97.8% were recurring. Using a standard rate per incident, we estimated that these recurring incidents cost about US$885K to remediate. We prioritized three issues for investigation."
         }
       },
       {
@@ -607,10 +607,36 @@ export const publicFeaturedProjects: PublicProject[] = [
           "en": "incidents in initial assessment"
         },
         "displayText": {
-          "pt": "Mais de 36 mil",
-          "en": "36,000+"
+          "pt": "36.194",
+          "en": "36,194"
         },
         "evidenceType": "measured",
+        "isQualitative": false
+      },
+      {
+        "id": "ind-gen-recurrence",
+        "label": {
+          "pt": "dos incidentes eram recorrentes",
+          "en": "of incidents were recurring"
+        },
+        "displayText": {
+          "pt": "97,8%",
+          "en": "97.8%"
+        },
+        "evidenceType": "measured",
+        "isQualitative": false
+      },
+      {
+          "id": "ind-gen-cost",
+        "label": {
+          "pt": "custo estimado de remediação dos incidentes recorrentes",
+          "en": "estimated remediation cost for recurring incidents"
+        },
+        "displayText": {
+          "pt": "US$ 885 mil",
+          "en": "US$885K"
+        },
+        "evidenceType": "estimated",
         "isQualitative": false
       },
       {
